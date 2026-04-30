@@ -1,5 +1,12 @@
+.claude
+.claude/*
+
 .venv
 .venv/*
 output
 output/*
 ctrip_scraper_*.log
+
+src/__pycache__
+src/__pycache__/*
+*.pyc
